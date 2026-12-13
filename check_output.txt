@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 7.4e-15, "objective": 7.4e-15, "improves_record": true, "message": "Certified growing root and upper marginal bracket."}
